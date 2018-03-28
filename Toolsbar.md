@@ -7,8 +7,8 @@ Herramienta de desplazamiento dentro del área del mapa
 ## Selección (Select)
 Herramienta de selección de geometrías
 ## Zum extensión (Zoom Extent)
-## Medición de área (Area measure)
-## Medición de distancia (Distance measure)
+## Medición de área (Area measure) ![Area measure](https://github.com/geowe/RTCMapping/blob/master/help/IMG/area_measure.PNG)
+## Medición de distancia (Distance measure) https://github.com/geowe/RTCMapping/blob/master/help/IMG/distante_measure.PNG
 ## Dibujo de punto (Point)
 ## Dibujo de línea (Line)
 ## Dibujo de polígono (Polygon)
