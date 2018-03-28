@@ -3,6 +3,6 @@
 * [Licencia](Licencia)
 * [Acceso](Acceso)
 * [Menú principal](Sidebar)
-* [Toolsbar](Barra de herramientas)
-* [Share mode](Modo colaborativo]
+* [Barra de herramientas](Toolsbar)
+* [Modo colaborativo](Share mode)
 * [Chat](Chat)
