@@ -4,3 +4,5 @@
 * Acceso
 * Sibebar
 * Toolsbar
+* Share mode
+* Chat
