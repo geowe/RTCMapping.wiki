@@ -1,1 +1,1 @@
-Licencia
+[http://www.geowe.org/index.php?id=termsOfUse](http://www.geowe.org/index.php?id=termsOfUse)
