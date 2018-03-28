@@ -1,4 +1,5 @@
-# Menú Principal (Sidebar)
+# Menú Principal (Sidebar) 
+![Sidebar icon](https://github.com/geowe/RTCMapping/blob/master/help/IMG/sidebar.PNG)
 
 El Menú principal contiene los contiene los siguientes apartados:
 
