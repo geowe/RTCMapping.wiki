@@ -1,10 +1,12 @@
 # Menú Principal (Sidebar)
 
-El menú de ayuda contiene los siguientes apartados:
+El Menú principal contiene los contiene los siguientes apartados:
 
-* Versión: 
-* Ayuda: Enlace externo a una página de ayuda.
+* Versión: Última versión desplegada.
 * Colaboradores: Indica el número de colaboradores esté en modo compartido.
-* Estado: indicará si está compartiendo el mapa.
-* Guardar: Añadir al sidebar un nuevo elemento que haga la funcionalidad de guardar(descargar) la capa de edición en formato geojson (WGS84) issue #11 .
-* Añadir mapas: esta funcionalidad no está previsa para la versión MVP. Se puede poner un mensaje indicándolo.
+* Mapas: Activación/Desactivación de mapa de trabajo
+* OSM: Activación/Desactivación de mapa base OpenStreetMap
+* Descargar: Descarga capa de edición en formato GeoJSON (WGs84)
+* Ayuda: Enlace externo la Wiki de ayuda.
+* Contacto: Enlace externo a formulario de contacto.
+* Condiciones de uso: Enlace externo a condiciones de uso.
