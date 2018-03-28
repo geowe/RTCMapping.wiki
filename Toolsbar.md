@@ -26,8 +26,7 @@ Creación de geometrías de tipo línea mediante vértices.
 ## Dibujo de polígono (Polygon) ![Draw polygon](https://github.com/geowe/RTCMapping/blob/master/help/IMG/draw_polygon.PNG)
 Creación de geometrías de tipo polígono mediante vértices.
 
-## Dibujo de línea a mano alzada (Draw free line) ![Draw free line]
-(https://github.com/geowe/RTCMapping/blob/master/help/IMG/draw_free_hand.PNG)
+## Dibujo de línea a mano alzada (Draw free line) ![Draw free line](https://github.com/geowe/RTCMapping/blob/master/help/IMG/draw_free_hand.PNG)
 Creación de geometrías de tipo línea a mano alzada.
 
 ## Dibujo de polígono a mano alzada (Draw free polygon) ![Draw free polygon](https://github.com/geowe/RTCMapping/blob/master/help/IMG/draw_free_polygon.PNG)
