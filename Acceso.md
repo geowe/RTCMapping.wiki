@@ -1,1 +1,1 @@
-La URL de acceso a la aplicación es [http://www.geowe.org/rtcmapping](http://www.geowe.org/rtcmapping/index.html)
+La URL de acceso a la aplicación es [http://rtcm-app.geowe.org/](http://rtcm-app.geowe.org/)
