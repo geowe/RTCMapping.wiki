@@ -1,1 +1,2 @@
-Modo colaborativo
+# Modo colaborativo (Share)
+
