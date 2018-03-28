@@ -1,9 +1,8 @@
 * [Home](Home)
+* [Objetivos](Objetivos]
+* [Licencia](Licencia)
 * [Acceso](Acceso)
-* Objetivos
-* Licencia
-* Acceso
-* Sibebar
-* Toolsbar
-* Share mode
-* Chat
+* [Sibebar](Menú principal)
+* [Toolsbar](Barra de herramientas)
+* [Share mode](Modo colaborativo]
+* [Chat](Chat)
