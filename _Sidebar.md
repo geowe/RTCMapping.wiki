@@ -2,7 +2,7 @@
 * [Objetivos](Objetivos)
 * [Licencia](Licencia)
 * [Acceso](Acceso)
-* [Sibebar](Menú principal)
+* [Sibebar](Sibebar)
 * [Toolsbar](Barra de herramientas)
 * [Share mode](Modo colaborativo]
 * [Chat](Chat)
