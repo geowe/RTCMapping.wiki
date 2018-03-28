@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Objetivos](Objetivos]
+* [Objetivos](Objetivos)
 * [Licencia](Licencia)
 * [Acceso](Acceso)
 * [Sibebar](Menú principal)
