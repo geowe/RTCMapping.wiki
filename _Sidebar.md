@@ -4,5 +4,5 @@
 * [Acceso](Acceso)
 * [Menú principal](Sidebar)
 * [Barra de herramientas](Toolsbar)
-* [Modo colaborativo](Share mode)
+* [Modo colaborativo](Share-mode)
 * [Chat](Chat)
