@@ -1,1 +1,1 @@
-[http://www.geowe.org/index.php?id=termsOfUse](http://www.geowe.org/index.php?id=termsOfUse)
+Toda la información sobre las condiciones de usos pueden consultarte en la siguiente dirección [http://www.geowe.org/index.php?id=termsOfUse](http://www.geowe.org/index.php?id=termsOfUse)
