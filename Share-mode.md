@@ -1,4 +1,6 @@
 # Modo colaborativo (Share)
 
 ![Share icon](https://github.com/geowe/RTCMapping/blob/master/help/IMG/share.PNG)
+Habilita el modo colaborativo por parte del autor del proyecto. El autor compartirá la url del proyecto con los demás colaboradores para la edición de la información tanto vectorial como alfanumérica.
+
 
