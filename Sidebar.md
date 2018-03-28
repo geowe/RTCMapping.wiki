@@ -2,11 +2,11 @@
 
 El Menú principal contiene los contiene los siguientes apartados:
 
-* Versión: Última versión desplegada.
-* Colaboradores: Indica el número de colaboradores esté en modo compartido.
-* Mapas: Activación/Desactivación de mapa de trabajo
-* OSM: Activación/Desactivación de mapa base OpenStreetMap
-* Descargar: Descarga capa de edición en formato GeoJSON (WGs84)
-* Ayuda: Enlace externo la Wiki de ayuda.
-* Contacto: Enlace externo a formulario de contacto.
-* Condiciones de uso: Enlace externo a condiciones de uso.
+* **Versión:** Última versión desplegada.
+* **Colaboradores:** Indica el número de colaboradores esté en modo compartido.
+* **Mapas:** Activación/Desactivación de capa vectorial de trabajo.
+* **OSM**: Activación/Desactivación de mapa base OpenStreetMap
+* **Descargar**: Descarga capa de edición en formato GeoJSON (WGs84)
+* **Ayuda**: Enlace externo la Wiki de ayuda.
+* **Contacto**: Enlace externo a formulario de contacto.
+* **Condiciones** de uso: Enlace externo a condiciones de uso.
