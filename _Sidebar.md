@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Objetivos](Objetivos)
-* [Licencia](Licencia)
+* [Licencia y condiciones de uso](Licencia)
 * [Acceso](Acceso)
 * [Menú principal](Sidebar)
 * [Barra de herramientas](Toolsbar)
