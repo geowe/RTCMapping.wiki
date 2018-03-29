@@ -1,1 +1,1 @@
-La URL de acceso a la aplicación es [http://rtcm-app.geowe.org/](http://rtcm-app.geowe.org/)
+La URL de acceso a la versión de demostración de la aplicación es [http://rtcm-app.geowe.org/](http://rtcm-app.geowe.org/).
