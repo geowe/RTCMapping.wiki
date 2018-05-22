@@ -1,1 +1,2 @@
 La URL de acceso a la versión de demostración de la aplicación es [http://rtcm-app.geowe.org/](http://rtcm-app.geowe.org/).
+![Sidebar icon](https://github.com/geowe/RTCMapping/blob/master/help/IMG/main.PNG)
