@@ -47,7 +47,7 @@ Dibuja un elemento del mapa a partir de un área de influencia del otro existent
 ## Información ![Info](https://github.com/geowe/RTCMapping/blob/master/help/IMG/info.PNG) 
 Abre tabla con datos asociados
 
-## Eliminar ![Delete](https://github.com/geowe/RTCMapping/blob/master/help/IMG/) 
+## Eliminar ![Delete](https://github.com/geowe/RTCMapping/blob/master/help/IMG/delete.PNG) 
 Elimina elemento del mapa seleccionado
 
 ## Geolocalizador (Search a place) ![Search a place](https://github.com/geowe/RTCMapping/blob/master/help/IMG/geocoding.png)
