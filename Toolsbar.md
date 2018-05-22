@@ -42,9 +42,12 @@ Creación de geometrías de tipo polígono a mano alzada.
 Modificación de geometrías mediante sus vértices. Para geometrías de tipo punto cambia a modo desplazamiento.
 
 ### Área de influencia (Buffer) ![Buffer](https://github.com/geowe/RTCMapping/blob/master/help/IMG/buffer.PNG)
+Dibuja un elemento del mapa a partir de un área de influencia del otro existente.
 
-## Información ![Info](https://github.com/geowe/RTCMapping/blob/master/help/IMG/info.PNG) Abre tabla con datos asociados
+## Información ![Info](https://github.com/geowe/RTCMapping/blob/master/help/IMG/info.PNG) 
+Abre tabla con datos asociados
 
-## Eliminar ![Delete](https://github.com/geowe/RTCMapping/blob/master/help/IMG/) Elimina elemento del mapa seleccionado
+## Eliminar ![Delete](https://github.com/geowe/RTCMapping/blob/master/help/IMG/) 
+Elimina elemento del mapa seleccionado
 
 ## Geolocalizador (Search a place) ![Search a place](https://github.com/geowe/RTCMapping/blob/master/help/IMG/geocoding.png)
