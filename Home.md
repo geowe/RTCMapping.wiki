@@ -6,7 +6,7 @@
 * [Licencia y condiciones de uso](Licencia-y-condiciones-de-uso)
 * [Acceso](Acceso)
 * [Menú principal](Sidebar)
-  * Añadir/Descargar mapas
+  * [Añadir/Descargar mapas](subida_descarga_mapas)
 * [Barra de herramientas](Toolbar)
-  * Edición de tabla de datos
+  * [Edición de tabla de datos](edicion_tabla)
 * [Modo colaborativo](Share-mode)
