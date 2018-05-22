@@ -1,1 +1,11 @@
 # Subida/Descarga de mapas
+
+![Diálogo subida de mapas](sube_mapa.PNG)
+
+Las opciones para añadir nuevos datos a nuestra sesión son dos:
+
+1. Desde **Archivo**. El archivo será subido desde un equipo local
+2. Desde **URL**
+
+Para ambas opciones el archivo deberá estar en formato [GeoJSON](http://geojson.org/) y en [sistema de coordenadas WGS84](https://es.wikipedia.org/wiki/WGS84). Estas dos propiedades pueden ser configuradas por la mayoría de los Sistemas de Información Geográfica o herramientas on-line de mapas como GeoWE.
+
