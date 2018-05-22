@@ -6,9 +6,7 @@
 * [Licencia y condiciones de uso](Licencia-y-condiciones-de-uso)
 * [Acceso](Acceso)
 * [Menú principal](Sidebar)
-  * Apple
-  * Apple
+  * Añadir/Descargar mapas
 * [Barra de herramientas](Toolbar)
-  * Apple
-  * Apple
+  * Edición de tabla de datos
 * [Modo colaborativo](Share-mode)
