@@ -13,4 +13,8 @@ Para ambas opciones el archivo deberá estar en formato [GeoJSON](http://geojson
 
 ## Descarga
 
-Comienza la descarga automática de los datos generados en formato GeoJSON WGS84. 
+Comienza la descarga automática de los datos generados en formato GeoJSON WGS84.
+ 
+![Datos RTCMapping](https://github.com/geowe/RTCMapping/blob/master/help/IMG/tabla_atributos.PNG)
+
+![Datos GIS](https://github.com/geowe/RTCMapping/blob/master/help/IMG/datos_gis.PNG)
