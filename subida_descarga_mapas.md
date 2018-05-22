@@ -1,6 +1,6 @@
 # Subida/Descarga de mapas
 
-![Diálogo subida de mapas](sube_mapa.PNG)
+![Diálogo subida de mapas](https://github.com/geowe/RTCMapping/blob/master/help/IMG/sube_mapa.PNG)
 
 Las opciones para añadir nuevos datos a nuestra sesión son dos:
 
