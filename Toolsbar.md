@@ -11,13 +11,15 @@ Herramienta de selección de geometrías
 ## Zum extensión (Zoom Extent) ![Zoom Extent](https://github.com/geowe/RTCMapping/blob/master/help/IMG/zoom_extent.PNG)
 Zum a la extensión de la capa de trabajo.
 
-## Medición de área (Area measure) ![Area measure](https://github.com/geowe/RTCMapping/blob/master/help/IMG/area_measure.PNG)
+## Herramientas de medición
+
+### Medición de área (Area measure) ![Area measure](https://github.com/geowe/RTCMapping/blob/master/help/IMG/area_measure.PNG)
 Herramienta de obtención del área (km2) de un polígono dibujado.
 
 ## Medición de distancia (Distance measure) ![Distance measure](https://github.com/geowe/RTCMapping/blob/master/help/IMG/distance_measure.PNG)
 Herramienta de obtención de longitud (km2) de una línea dibujada.
 
-## Dibujo de punto (Draw Point) ![Point](https://github.com/geowe/RTCMapping/blob/master/help/IMG/draw_point.PNG)
+### Dibujo de punto (Draw Point) ![Point](https://github.com/geowe/RTCMapping/blob/master/help/IMG/draw_point.PNG)
 Creación de geometrías de tipo punto.
 
 ## Dibujo de línea (Draw Line) ![Line](https://github.com/geowe/RTCMapping/blob/master/help/IMG/draw_line.PNG)
