@@ -3,7 +3,7 @@
 
 El Menú principal contiene los contiene los siguientes apartados:
 
-<img align="left"  width="150" padding= "10" src="https://github.com/geowe/RTCMapping/blob/master/help/IMG/sidebar_2.PNG">
+<img align="left"  hspace="20" width="150" padding= "10" src="https://github.com/geowe/RTCMapping/blob/master/help/IMG/sidebar_2.PNG">
 
 * **Versión:** Última versión desplegada.
 * **Colaboradores:** Indica el número de colaboradores esté en modo compartido.
