@@ -3,5 +3,5 @@
 * [Licencia y condiciones de uso](Licencia-y-condiciones-de-uso)
 * [Acceso](Acceso)
 * [Menú principal](Sidebar)
-* [Barra de herramientas](Toolsbar)
+* [Barra de herramientas](Toolbar)
 * [Modo colaborativo](Share-mode)
