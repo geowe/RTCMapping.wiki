@@ -2,6 +2,7 @@
 ![Sidebar icon](https://github.com/geowe/RTCMapping/blob/master/help/IMG/sidebar.PNG)
 
 El Menú principal contiene los contiene los siguientes apartados:
+<img style="float: right;" src="https://github.com/geowe/RTCMapping/blob/master/help/IMG/sidebar.PNG">
 
 * **Versión:** Última versión desplegada.
 * **Colaboradores:** Indica el número de colaboradores esté en modo compartido.
