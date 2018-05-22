@@ -6,7 +6,9 @@
 * [Licencia y condiciones de uso](Licencia-y-condiciones-de-uso)
 * [Acceso](Acceso)
 * [Menú principal](Sidebar)
- * Descarga
- * Carga
+  * Apple
+  * Apple
 * [Barra de herramientas](Toolbar)
+  * Apple
+  * Apple
 * [Modo colaborativo](Share-mode)
