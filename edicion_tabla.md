@@ -4,8 +4,8 @@ Desde el barra de herramientas, podemos acceder a la consulta y edición de los 
 
 La tabla recoge datos básicos sobre la sesión de trabajo (id, nick, shared) y permite la generación de nuevos atributos.
 
-* ID: Identificador del elemento. Definido por el nick del usuario que lo creo y la hora de creación (en milisegundos)
-* NICK: nick del último usuario que modificón el elemento.
-* SHARED: indica si el elemento ha sido compartido.
+* **ID**: Identificador del elemento. Definido por el nick del usuario que lo creo y la hora de creación (en milisegundos)
+* **NICK**: último usuario que modificó el elemento.
+* **SHARED**: indica si el elemento ha sido compartido.
 
 ![Datos RTCMapping](help/IMG/tabla_atributos.PNG "Vista de tabla de datos asociados")
