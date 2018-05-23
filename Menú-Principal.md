@@ -1,9 +1,9 @@
 # Menú Principal (Sidebar) 
-![Sidebar icon](https://github.com/geowe/RTCMapping/blob/master/help/IMG/sidebar.PNG)
+![Sidebar icon](help/IMG/sidebar.PNG)
 
 El Menú principal contiene los contiene los siguientes apartados:
 
-<img align="left"  hspace="20" width="150" padding= "10" src="https://github.com/geowe/RTCMapping/blob/master/help/IMG/sidebar_2.PNG">
+<img align="left"  hspace="20" width="150" padding= "10" src="help/IMG/sidebar_2.PNG">
 
 * **Versión:** Última versión desplegada.
 * **Colaboradores conectados:** Indica el número de colaboradores estén en modo compartido. Estando en modo Compartido, podemos *obtener la URL de la sesión haciendo clic en "Conectado"*.
