@@ -17,4 +17,4 @@ Comienza la descarga automática de los datos generados en formato GeoJSON WGS84
  
 ![Datos RTCMapping](https://github.com/geowe/RTCMapping/blob/master/help/IMG/tabla_atributos.PNG "Datos RTCMapping")
 
-![Datos GIS](https://github.com/geowe/RTCMapping/blob/master/help/IMG/datos_gis.PNG "Datos GIS]")
+![Datos GIS](https://github.com/geowe/RTCMapping/blob/master/help/IMG/datos_gis.PNG "Datos GIS")
