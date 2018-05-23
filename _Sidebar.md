@@ -2,6 +2,6 @@
 * [Objetivos](Objetivos)
 * [Licencia y condiciones de uso](Licencia-y-condiciones-de-uso)
 * [Acceso](Acceso)
-* [Menú principal](Sidebar)
+* [Menú principal](Menú-Principal)
 * [Barra de herramientas](Toolbar)
 * [Modo colaborativo](Share-mode)
