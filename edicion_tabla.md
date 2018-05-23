@@ -1,6 +1,6 @@
 # Edición de tabla de datos
 
-Desde el barra de herramientas, podemos acceder a la consulta y edición de los datos asociados. [Info](help/IMG/info.PNG "Info").
+Desde el barra de herramientas, podemos acceder a la consulta y edición de los datos asociados. ![Info](help/IMG/info.PNG "Info").
 
 La tabla recoge datos básicos sobre la sesión de trabajo (id, nick, shared) y permite la generación de nuevos atributos.
 
