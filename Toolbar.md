@@ -54,5 +54,5 @@ Elimina elemento del mapa seleccionado
 ## Mostrar información en popup
 
 ### Herramienta para activar popup de información de un elemento ![Popup](help/IMG/tooltip-icon.PNG)
-Con esta herramienta activa, al pulsar sobre un elemento del mapa (punto, línea o polígono),se mostrará un popup con la información alfanumérica del elemento. Si existe un atributo **img-url**, se mostrará una miniatura de la imagen, que además será un link a la misma.
+Con esta herramienta activa, al pulsar sobre un elemento del mapa (punto, línea o polígono),se mostrará un popup con la información alfanumérica del elemento. Si existe un atributo **url-img**, se mostrará una miniatura de la imagen, que además será un link a la misma.
 ## Geolocalizador (Search a place) ![Search a place](help/IMG/geocoding.png)
