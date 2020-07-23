@@ -14,7 +14,7 @@ Para ambas opciones el archivo deberá estar en formato [GeoJSON](http://geojson
 3. Añadir capa de un servicio WMS
 A partir de la versión 1.4.0 se permite la incorporación de otro mapa base, a partir de un servidor de mapas WMS. Aparececiendo una nueva pestaña WMS en el diálogo de añaidr mapas. Será tan sencillo como indicar la URL del servicio de mapas y el nombre de la capa, tal como se muestra en el _capabilities_ de dicho servicio.
 
-![Diálogo carga WMS](help/IMG/rtcm-addWMS.png.PNG "Diálogo de carga WMS")
+![Diálogo carga WMS](help/IMG/rtcm-addWMS.png "Diálogo de carga WMS")
 
 ## Descarga
 
